@@ -1,0 +1,1205 @@
+{
+  "response_code": 0,
+  "results": [
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Geografie",
+      "question": "Welches Land hat die meisten Nachbarländer in Europa?",
+      "correct_answer": "Deutschland",
+      "incorrect_answers": [
+        "Frankreich",
+        "Polen",
+        "Spanien"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Geografie",
+      "question": "Welche Stadt liegt am weitesten nördlich?",
+      "correct_answer": "Oslo",
+      "incorrect_answers": [
+        "Berlin",
+        "London",
+        "Paris"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Mathematik",
+      "question": "Was ist die Summe der ersten 15 ungeraden Zahlen?",
+      "correct_answer": "225",
+      "incorrect_answers": [
+        "120",
+        "196",
+        "210"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Mathematik",
+      "question": "Wenn x² - 6x + 8 = 0, welche Werte kann x annehmen?",
+      "correct_answer": "2 oder 4",
+      "incorrect_answers": [
+        "-2 oder -4",
+        "1 oder 8",
+        "-1 oder -8"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Wissenschaft",
+      "question": "Welches Gas hat die chemische Formel CO2?",
+      "correct_answer": "Kohlendioxid",
+      "incorrect_answers": [
+        "Sauerstoff",
+        "Kohlenmonoxid",
+        "Methan"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Wissenschaft",
+      "question": "Wie viele Chromosomen hat ein Mensch normalerweise?",
+      "correct_answer": "46",
+      "incorrect_answers": [
+        "23",
+        "44",
+        "48"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Tiere",
+      "question": "Welches Tier kann am längsten unter Wasser bleiben?",
+      "correct_answer": "Pottwal",
+      "incorrect_answers": [
+        "Hai",
+        "Delfin",
+        "Seehund"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Tiere",
+      "question": "Welches Tier legt die größten Eier?",
+      "correct_answer": "Strauß",
+      "incorrect_answers": [
+        "Krokodil",
+        "Adler",
+        "Pinguin"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Unterhaltung",
+      "question": "Wer schrieb die ‚Game of Thrones‘-Bücher?",
+      "correct_answer": "George R. R. Martin",
+      "incorrect_answers": [
+        "J. K. Rowling",
+        "J. R. R. Tolkien",
+        "Stephen King"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Unterhaltung",
+      "question": "Welcher Film gewann 1994 den Oscar für den besten Film?",
+      "correct_answer": "Forrest Gump",
+      "incorrect_answers": [
+        "Pulp Fiction",
+        "Die Verurteilten",
+        "Schindlers Liste"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Geografie",
+      "question": "Welches Land hat die meisten Nachbarländer in Europa?",
+      "correct_answer": "Deutschland",
+      "incorrect_answers": [
+        "Frankreich",
+        "Polen",
+        "Spanien"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Geografie",
+      "question": "Welche Stadt liegt am weitesten nördlich?",
+      "correct_answer": "Oslo",
+      "incorrect_answers": [
+        "Berlin",
+        "London",
+        "Paris"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Mathematik",
+      "question": "Was ist die Summe der ersten 15 ungeraden Zahlen?",
+      "correct_answer": "225",
+      "incorrect_answers": [
+        "120",
+        "196",
+        "210"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Mathematik",
+      "question": "Wenn x² - 6x + 8 = 0, welche Werte kann x annehmen?",
+      "correct_answer": "2 oder 4",
+      "incorrect_answers": [
+        "-2 oder -4",
+        "1 oder 8",
+        "-1 oder -8"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Wissenschaft",
+      "question": "Welches Gas hat die chemische Formel CO2?",
+      "correct_answer": "Kohlendioxid",
+      "incorrect_answers": [
+        "Sauerstoff",
+        "Kohlenmonoxid",
+        "Methan"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Wissenschaft",
+      "question": "Wie viele Chromosomen hat ein Mensch normalerweise?",
+      "correct_answer": "46",
+      "incorrect_answers": [
+        "23",
+        "44",
+        "48"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Tiere",
+      "question": "Welches Tier kann am längsten unter Wasser bleiben?",
+      "correct_answer": "Pottwal",
+      "incorrect_answers": [
+        "Hai",
+        "Delfin",
+        "Seehund"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Tiere",
+      "question": "Welches Tier legt die größten Eier?",
+      "correct_answer": "Strauß",
+      "incorrect_answers": [
+        "Krokodil",
+        "Adler",
+        "Pinguin"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Unterhaltung",
+      "question": "Wer schrieb die ‚Game of Thrones‘-Bücher?",
+      "correct_answer": "George R. R. Martin",
+      "incorrect_answers": [
+        "J. K. Rowling",
+        "J. R. R. Tolkien",
+        "Stephen King"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Unterhaltung",
+      "question": "Welcher Film gewann 1994 den Oscar für den besten Film?",
+      "correct_answer": "Forrest Gump",
+      "incorrect_answers": [
+        "Pulp Fiction",
+        "Die Verurteilten",
+        "Schindlers Liste"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Geografie",
+      "question": "Welches Land hat die meisten Nachbarländer in Europa?",
+      "correct_answer": "Deutschland",
+      "incorrect_answers": [
+        "Frankreich",
+        "Polen",
+        "Spanien"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Geografie",
+      "question": "Welche Stadt liegt am weitesten nördlich?",
+      "correct_answer": "Oslo",
+      "incorrect_answers": [
+        "Berlin",
+        "London",
+        "Paris"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Mathematik",
+      "question": "Was ist die Summe der ersten 15 ungeraden Zahlen?",
+      "correct_answer": "225",
+      "incorrect_answers": [
+        "120",
+        "196",
+        "210"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Mathematik",
+      "question": "Wenn x² - 6x + 8 = 0, welche Werte kann x annehmen?",
+      "correct_answer": "2 oder 4",
+      "incorrect_answers": [
+        "-2 oder -4",
+        "1 oder 8",
+        "-1 oder -8"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Wissenschaft",
+      "question": "Welches Gas hat die chemische Formel CO2?",
+      "correct_answer": "Kohlendioxid",
+      "incorrect_answers": [
+        "Sauerstoff",
+        "Kohlenmonoxid",
+        "Methan"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Wissenschaft",
+      "question": "Wie viele Chromosomen hat ein Mensch normalerweise?",
+      "correct_answer": "46",
+      "incorrect_answers": [
+        "23",
+        "44",
+        "48"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Tiere",
+      "question": "Welches Tier kann am längsten unter Wasser bleiben?",
+      "correct_answer": "Pottwal",
+      "incorrect_answers": [
+        "Hai",
+        "Delfin",
+        "Seehund"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Tiere",
+      "question": "Welches Tier legt die größten Eier?",
+      "correct_answer": "Strauß",
+      "incorrect_answers": [
+        "Krokodil",
+        "Adler",
+        "Pinguin"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Unterhaltung",
+      "question": "Wer schrieb die ‚Game of Thrones‘-Bücher?",
+      "correct_answer": "George R. R. Martin",
+      "incorrect_answers": [
+        "J. K. Rowling",
+        "J. R. R. Tolkien",
+        "Stephen King"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Unterhaltung",
+      "question": "Welcher Film gewann 1994 den Oscar für den besten Film?",
+      "correct_answer": "Forrest Gump",
+      "incorrect_answers": [
+        "Pulp Fiction",
+        "Die Verurteilten",
+        "Schindlers Liste"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Geografie",
+      "question": "Welches Land hat die meisten Nachbarländer in Europa?",
+      "correct_answer": "Deutschland",
+      "incorrect_answers": [
+        "Frankreich",
+        "Polen",
+        "Spanien"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Geografie",
+      "question": "Welche Stadt liegt am weitesten nördlich?",
+      "correct_answer": "Oslo",
+      "incorrect_answers": [
+        "Berlin",
+        "London",
+        "Paris"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Mathematik",
+      "question": "Was ist die Summe der ersten 15 ungeraden Zahlen?",
+      "correct_answer": "225",
+      "incorrect_answers": [
+        "120",
+        "196",
+        "210"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Mathematik",
+      "question": "Wenn x² - 6x + 8 = 0, welche Werte kann x annehmen?",
+      "correct_answer": "2 oder 4",
+      "incorrect_answers": [
+        "-2 oder -4",
+        "1 oder 8",
+        "-1 oder -8"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Wissenschaft",
+      "question": "Welches Gas hat die chemische Formel CO2?",
+      "correct_answer": "Kohlendioxid",
+      "incorrect_answers": [
+        "Sauerstoff",
+        "Kohlenmonoxid",
+        "Methan"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Wissenschaft",
+      "question": "Wie viele Chromosomen hat ein Mensch normalerweise?",
+      "correct_answer": "46",
+      "incorrect_answers": [
+        "23",
+        "44",
+        "48"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Tiere",
+      "question": "Welches Tier kann am längsten unter Wasser bleiben?",
+      "correct_answer": "Pottwal",
+      "incorrect_answers": [
+        "Hai",
+        "Delfin",
+        "Seehund"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Tiere",
+      "question": "Welches Tier legt die größten Eier?",
+      "correct_answer": "Strauß",
+      "incorrect_answers": [
+        "Krokodil",
+        "Adler",
+        "Pinguin"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Unterhaltung",
+      "question": "Wer schrieb die ‚Game of Thrones‘-Bücher?",
+      "correct_answer": "George R. R. Martin",
+      "incorrect_answers": [
+        "J. K. Rowling",
+        "J. R. R. Tolkien",
+        "Stephen King"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Unterhaltung",
+      "question": "Welcher Film gewann 1994 den Oscar für den besten Film?",
+      "correct_answer": "Forrest Gump",
+      "incorrect_answers": [
+        "Pulp Fiction",
+        "Die Verurteilten",
+        "Schindlers Liste"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Geografie",
+      "question": "Welches Land hat die meisten Nachbarländer in Europa?",
+      "correct_answer": "Deutschland",
+      "incorrect_answers": [
+        "Frankreich",
+        "Polen",
+        "Spanien"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Geografie",
+      "question": "Welche Stadt liegt am weitesten nördlich?",
+      "correct_answer": "Oslo",
+      "incorrect_answers": [
+        "Berlin",
+        "London",
+        "Paris"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Mathematik",
+      "question": "Was ist die Summe der ersten 15 ungeraden Zahlen?",
+      "correct_answer": "225",
+      "incorrect_answers": [
+        "120",
+        "196",
+        "210"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Mathematik",
+      "question": "Wenn x² - 6x + 8 = 0, welche Werte kann x annehmen?",
+      "correct_answer": "2 oder 4",
+      "incorrect_answers": [
+        "-2 oder -4",
+        "1 oder 8",
+        "-1 oder -8"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Wissenschaft",
+      "question": "Welches Gas hat die chemische Formel CO2?",
+      "correct_answer": "Kohlendioxid",
+      "incorrect_answers": [
+        "Sauerstoff",
+        "Kohlenmonoxid",
+        "Methan"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Wissenschaft",
+      "question": "Wie viele Chromosomen hat ein Mensch normalerweise?",
+      "correct_answer": "46",
+      "incorrect_answers": [
+        "23",
+        "44",
+        "48"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Tiere",
+      "question": "Welches Tier kann am längsten unter Wasser bleiben?",
+      "correct_answer": "Pottwal",
+      "incorrect_answers": [
+        "Hai",
+        "Delfin",
+        "Seehund"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Tiere",
+      "question": "Welches Tier legt die größten Eier?",
+      "correct_answer": "Strauß",
+      "incorrect_answers": [
+        "Krokodil",
+        "Adler",
+        "Pinguin"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Unterhaltung",
+      "question": "Wer schrieb die ‚Game of Thrones‘-Bücher?",
+      "correct_answer": "George R. R. Martin",
+      "incorrect_answers": [
+        "J. K. Rowling",
+        "J. R. R. Tolkien",
+        "Stephen King"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Unterhaltung",
+      "question": "Welcher Film gewann 1994 den Oscar für den besten Film?",
+      "correct_answer": "Forrest Gump",
+      "incorrect_answers": [
+        "Pulp Fiction",
+        "Die Verurteilten",
+        "Schindlers Liste"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Geografie",
+      "question": "Welches Land hat die meisten Nachbarländer in Europa?",
+      "correct_answer": "Deutschland",
+      "incorrect_answers": [
+        "Frankreich",
+        "Polen",
+        "Spanien"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Geografie",
+      "question": "Welche Stadt liegt am weitesten nördlich?",
+      "correct_answer": "Oslo",
+      "incorrect_answers": [
+        "Berlin",
+        "London",
+        "Paris"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Mathematik",
+      "question": "Was ist die Summe der ersten 15 ungeraden Zahlen?",
+      "correct_answer": "225",
+      "incorrect_answers": [
+        "120",
+        "196",
+        "210"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Mathematik",
+      "question": "Wenn x² - 6x + 8 = 0, welche Werte kann x annehmen?",
+      "correct_answer": "2 oder 4",
+      "incorrect_answers": [
+        "-2 oder -4",
+        "1 oder 8",
+        "-1 oder -8"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Wissenschaft",
+      "question": "Welches Gas hat die chemische Formel CO2?",
+      "correct_answer": "Kohlendioxid",
+      "incorrect_answers": [
+        "Sauerstoff",
+        "Kohlenmonoxid",
+        "Methan"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Wissenschaft",
+      "question": "Wie viele Chromosomen hat ein Mensch normalerweise?",
+      "correct_answer": "46",
+      "incorrect_answers": [
+        "23",
+        "44",
+        "48"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Tiere",
+      "question": "Welches Tier kann am längsten unter Wasser bleiben?",
+      "correct_answer": "Pottwal",
+      "incorrect_answers": [
+        "Hai",
+        "Delfin",
+        "Seehund"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Tiere",
+      "question": "Welches Tier legt die größten Eier?",
+      "correct_answer": "Strauß",
+      "incorrect_answers": [
+        "Krokodil",
+        "Adler",
+        "Pinguin"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Unterhaltung",
+      "question": "Wer schrieb die ‚Game of Thrones‘-Bücher?",
+      "correct_answer": "George R. R. Martin",
+      "incorrect_answers": [
+        "J. K. Rowling",
+        "J. R. R. Tolkien",
+        "Stephen King"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Unterhaltung",
+      "question": "Welcher Film gewann 1994 den Oscar für den besten Film?",
+      "correct_answer": "Forrest Gump",
+      "incorrect_answers": [
+        "Pulp Fiction",
+        "Die Verurteilten",
+        "Schindlers Liste"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Geografie",
+      "question": "Welches Land hat die meisten Nachbarländer in Europa?",
+      "correct_answer": "Deutschland",
+      "incorrect_answers": [
+        "Frankreich",
+        "Polen",
+        "Spanien"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Geografie",
+      "question": "Welche Stadt liegt am weitesten nördlich?",
+      "correct_answer": "Oslo",
+      "incorrect_answers": [
+        "Berlin",
+        "London",
+        "Paris"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Mathematik",
+      "question": "Was ist die Summe der ersten 15 ungeraden Zahlen?",
+      "correct_answer": "225",
+      "incorrect_answers": [
+        "120",
+        "196",
+        "210"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Mathematik",
+      "question": "Wenn x² - 6x + 8 = 0, welche Werte kann x annehmen?",
+      "correct_answer": "2 oder 4",
+      "incorrect_answers": [
+        "-2 oder -4",
+        "1 oder 8",
+        "-1 oder -8"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Wissenschaft",
+      "question": "Welches Gas hat die chemische Formel CO2?",
+      "correct_answer": "Kohlendioxid",
+      "incorrect_answers": [
+        "Sauerstoff",
+        "Kohlenmonoxid",
+        "Methan"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Wissenschaft",
+      "question": "Wie viele Chromosomen hat ein Mensch normalerweise?",
+      "correct_answer": "46",
+      "incorrect_answers": [
+        "23",
+        "44",
+        "48"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Tiere",
+      "question": "Welches Tier kann am längsten unter Wasser bleiben?",
+      "correct_answer": "Pottwal",
+      "incorrect_answers": [
+        "Hai",
+        "Delfin",
+        "Seehund"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Tiere",
+      "question": "Welches Tier legt die größten Eier?",
+      "correct_answer": "Strauß",
+      "incorrect_answers": [
+        "Krokodil",
+        "Adler",
+        "Pinguin"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Unterhaltung",
+      "question": "Wer schrieb die ‚Game of Thrones‘-Bücher?",
+      "correct_answer": "George R. R. Martin",
+      "incorrect_answers": [
+        "J. K. Rowling",
+        "J. R. R. Tolkien",
+        "Stephen King"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Unterhaltung",
+      "question": "Welcher Film gewann 1994 den Oscar für den besten Film?",
+      "correct_answer": "Forrest Gump",
+      "incorrect_answers": [
+        "Pulp Fiction",
+        "Die Verurteilten",
+        "Schindlers Liste"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Geografie",
+      "question": "Welches Land hat die meisten Nachbarländer in Europa?",
+      "correct_answer": "Deutschland",
+      "incorrect_answers": [
+        "Frankreich",
+        "Polen",
+        "Spanien"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Geografie",
+      "question": "Welche Stadt liegt am weitesten nördlich?",
+      "correct_answer": "Oslo",
+      "incorrect_answers": [
+        "Berlin",
+        "London",
+        "Paris"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Mathematik",
+      "question": "Was ist die Summe der ersten 15 ungeraden Zahlen?",
+      "correct_answer": "225",
+      "incorrect_answers": [
+        "120",
+        "196",
+        "210"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Mathematik",
+      "question": "Wenn x² - 6x + 8 = 0, welche Werte kann x annehmen?",
+      "correct_answer": "2 oder 4",
+      "incorrect_answers": [
+        "-2 oder -4",
+        "1 oder 8",
+        "-1 oder -8"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Wissenschaft",
+      "question": "Welches Gas hat die chemische Formel CO2?",
+      "correct_answer": "Kohlendioxid",
+      "incorrect_answers": [
+        "Sauerstoff",
+        "Kohlenmonoxid",
+        "Methan"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Wissenschaft",
+      "question": "Wie viele Chromosomen hat ein Mensch normalerweise?",
+      "correct_answer": "46",
+      "incorrect_answers": [
+        "23",
+        "44",
+        "48"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Tiere",
+      "question": "Welches Tier kann am längsten unter Wasser bleiben?",
+      "correct_answer": "Pottwal",
+      "incorrect_answers": [
+        "Hai",
+        "Delfin",
+        "Seehund"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Tiere",
+      "question": "Welches Tier legt die größten Eier?",
+      "correct_answer": "Strauß",
+      "incorrect_answers": [
+        "Krokodil",
+        "Adler",
+        "Pinguin"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Unterhaltung",
+      "question": "Wer schrieb die ‚Game of Thrones‘-Bücher?",
+      "correct_answer": "George R. R. Martin",
+      "incorrect_answers": [
+        "J. K. Rowling",
+        "J. R. R. Tolkien",
+        "Stephen King"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Unterhaltung",
+      "question": "Welcher Film gewann 1994 den Oscar für den besten Film?",
+      "correct_answer": "Forrest Gump",
+      "incorrect_answers": [
+        "Pulp Fiction",
+        "Die Verurteilten",
+        "Schindlers Liste"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Geografie",
+      "question": "Welches Land hat die meisten Nachbarländer in Europa?",
+      "correct_answer": "Deutschland",
+      "incorrect_answers": [
+        "Frankreich",
+        "Polen",
+        "Spanien"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Geografie",
+      "question": "Welche Stadt liegt am weitesten nördlich?",
+      "correct_answer": "Oslo",
+      "incorrect_answers": [
+        "Berlin",
+        "London",
+        "Paris"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Mathematik",
+      "question": "Was ist die Summe der ersten 15 ungeraden Zahlen?",
+      "correct_answer": "225",
+      "incorrect_answers": [
+        "120",
+        "196",
+        "210"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Mathematik",
+      "question": "Wenn x² - 6x + 8 = 0, welche Werte kann x annehmen?",
+      "correct_answer": "2 oder 4",
+      "incorrect_answers": [
+        "-2 oder -4",
+        "1 oder 8",
+        "-1 oder -8"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Wissenschaft",
+      "question": "Welches Gas hat die chemische Formel CO2?",
+      "correct_answer": "Kohlendioxid",
+      "incorrect_answers": [
+        "Sauerstoff",
+        "Kohlenmonoxid",
+        "Methan"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Wissenschaft",
+      "question": "Wie viele Chromosomen hat ein Mensch normalerweise?",
+      "correct_answer": "46",
+      "incorrect_answers": [
+        "23",
+        "44",
+        "48"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Tiere",
+      "question": "Welches Tier kann am längsten unter Wasser bleiben?",
+      "correct_answer": "Pottwal",
+      "incorrect_answers": [
+        "Hai",
+        "Delfin",
+        "Seehund"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Tiere",
+      "question": "Welches Tier legt die größten Eier?",
+      "correct_answer": "Strauß",
+      "incorrect_answers": [
+        "Krokodil",
+        "Adler",
+        "Pinguin"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Unterhaltung",
+      "question": "Wer schrieb die ‚Game of Thrones‘-Bücher?",
+      "correct_answer": "George R. R. Martin",
+      "incorrect_answers": [
+        "J. K. Rowling",
+        "J. R. R. Tolkien",
+        "Stephen King"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Unterhaltung",
+      "question": "Welcher Film gewann 1994 den Oscar für den besten Film?",
+      "correct_answer": "Forrest Gump",
+      "incorrect_answers": [
+        "Pulp Fiction",
+        "Die Verurteilten",
+        "Schindlers Liste"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Geografie",
+      "question": "Welches Land hat die meisten Nachbarländer in Europa?",
+      "correct_answer": "Deutschland",
+      "incorrect_answers": [
+        "Frankreich",
+        "Polen",
+        "Spanien"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Geografie",
+      "question": "Welche Stadt liegt am weitesten nördlich?",
+      "correct_answer": "Oslo",
+      "incorrect_answers": [
+        "Berlin",
+        "London",
+        "Paris"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Mathematik",
+      "question": "Was ist die Summe der ersten 15 ungeraden Zahlen?",
+      "correct_answer": "225",
+      "incorrect_answers": [
+        "120",
+        "196",
+        "210"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Mathematik",
+      "question": "Wenn x² - 6x + 8 = 0, welche Werte kann x annehmen?",
+      "correct_answer": "2 oder 4",
+      "incorrect_answers": [
+        "-2 oder -4",
+        "1 oder 8",
+        "-1 oder -8"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Wissenschaft",
+      "question": "Welches Gas hat die chemische Formel CO2?",
+      "correct_answer": "Kohlendioxid",
+      "incorrect_answers": [
+        "Sauerstoff",
+        "Kohlenmonoxid",
+        "Methan"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Wissenschaft",
+      "question": "Wie viele Chromosomen hat ein Mensch normalerweise?",
+      "correct_answer": "46",
+      "incorrect_answers": [
+        "23",
+        "44",
+        "48"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Tiere",
+      "question": "Welches Tier kann am längsten unter Wasser bleiben?",
+      "correct_answer": "Pottwal",
+      "incorrect_answers": [
+        "Hai",
+        "Delfin",
+        "Seehund"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Tiere",
+      "question": "Welches Tier legt die größten Eier?",
+      "correct_answer": "Strauß",
+      "incorrect_answers": [
+        "Krokodil",
+        "Adler",
+        "Pinguin"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Unterhaltung",
+      "question": "Wer schrieb die ‚Game of Thrones‘-Bücher?",
+      "correct_answer": "George R. R. Martin",
+      "incorrect_answers": [
+        "J. K. Rowling",
+        "J. R. R. Tolkien",
+        "Stephen King"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Unterhaltung",
+      "question": "Welcher Film gewann 1994 den Oscar für den besten Film?",
+      "correct_answer": "Forrest Gump",
+      "incorrect_answers": [
+        "Pulp Fiction",
+        "Die Verurteilten",
+        "Schindlers Liste"
+      ]
+    }
+  ]
+}
